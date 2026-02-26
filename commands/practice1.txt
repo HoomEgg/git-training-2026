@@ -1,0 +1,8 @@
+•	git init - создание репозитория
+•	git clone - клонирования репозитория
+•	git status - состояние
+•	git add - добавление файлов
+•	git commit - коммит
+•	git branch - ветка
+•	git checkout - между ветками туда сюда
+•	git push - отправить на гитхаб
